@@ -1,0 +1,6 @@
+{
+  "name": "Arrakis Dusk: Dune Survival",
+  "description": "3D Arrakis desert survival action game featuring a 15-segment sandworm, 4-wing ornithopter, outpost defense turrets, and dynamic sandstorms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
